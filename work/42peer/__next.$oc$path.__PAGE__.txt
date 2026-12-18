@@ -1,0 +1,31 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/3m1ey3ae31zl2.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+5:"/_next/static/chunks/3ac0hkah-fng1.js"
+6:"/_next/static/chunks/3_ua7eg8p4mjs.js"
+7:I[22016,["$5","$6"],""]
+c:I[70877,["$5"],"default"]
+f:I[58561,["$5","$6"],"default"]
+10:I[72900,["$5","$6"],"default"]
+11:I[97367,["$2"],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$2"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$2"],"$17"]
+:HL["/_next/static/chunks/3x7f1s-2mw18e.css","style"]
+9:X
+9:C
+a:X
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"lang":"en","className":"reading","children":[["$","$Lf",null,{"hangul":false,"latin":true}],["$","header",null,{"className":"flex justify-between items-center","children":[["$","nav",null,{"className":"crumbs","aria-label":"Breadcrumb","children":[["$","$L7",null,{"href":"/","prefetch":false,"children":[["$","span",null,{"aria-hidden":"true","children":"←  "}],"jujeon"]}],["$","$L7",null,{"href":"/work/","children":"Work"}]]}],["$","div",null,{"className":"controls flex items-center","children":[["$","nav",null,{"className":"language flex items-center gap-1","aria-label":"Language","children":[["$","$L7",null,{"href":"/work/42peer/","replace":true,"hrefLang":"en","aria-current":"page","children":"EN"}],["$","span",null,{"aria-hidden":"true","children":"/"}],["$","$L7",null,{"href":"/ko/work/42peer/","replace":true,"hrefLang":"ko","children":"KR"}]]}],["$","$L10",null,{}]]}]]}],["$","article",null,{"children":[["$","h1",null,{"children":"42Peer"}],["$","p",null,{"className":"role","children":"Founder & First President"}],false,[["$","p","p-0",{"children":"I founded a peer learning community at 42 Seoul and served as its first president. Of the 1,500 students on campus, 600 joined."}],"\n",["$","h2","h2-0",{"children":"Giving everyone a turn to explain"}],"\n",["$","p","p-1",{"children":"In some study sessions, only the presenter had worked through the problem in depth. We switched to pairs so each person had a turn to explain their approach and ask about the other person’s solution."}],"\n",["$","p","p-2",{"children":"During my term from July 2022 to August 2023, the community ran about 220 study groups and team projects and held around 50 seminars."}],"\n",["$","p","p-3",{"children":["$","$L7","a-0",{"href":"/writing/peer-learning/","prefetch":false,"children":"What changed when we started working in pairs"}]}]]]}],["$","div",null,{"className":"bottom","children":[["$","nav",null,{"className":"menu","aria-label":"Menu","children":[["$","$L7","about",{"href":"/about/","children":"About"}],["$","$L7","work",{"href":"/work/","aria-current":"page","children":"Work"}],["$","$L7","writing",{"href":"/writing/","children":"Writing"}]]}],["$","footer",null,{"className":"flex flex-wrap gap-x-5 gap-y-2","children":[["$","a",null,{"href":"https://github.com/joonseong11","children":"GitHub"}],["$","a",null,{"href":"https://www.linkedin.com/in/jujeon42/","children":"LinkedIn"}],["$","$L7",null,{"href":"/resume/","children":"Resume"}]]}]]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/3_ua7eg8p4mjs.js","async":true}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$a"}}]]
+b:[["children",{"s":{"n":"path","t":"oc","k":"work/42peer","s":[]},"h":131184,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3x7f1s-2mw18e.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3ac0hkah-fng1.js","async":true}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","$Lc",null,{"html":"try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}"}]}],["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]]}]]}],"p":"$@d","v":null,"s":"$a"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","main",null,{"lang":"en","className":"reading","children":[["$","header",null,{"children":["$","$L7",null,{"href":"/","children":[["$","span",null,{"aria-hidden":"true","children":"←  "}],"jujeon"]}]}],["$","article",null,{"children":[["$","h1",null,{"children":"404"}],["$","p",null,{"children":["Page not found. ",["$","$L7",null,{"href":"/","children":"Home"}]]}],["$","p",null,{"lang":"ko","children":["페이지를 찾을 수 없습니다. ",["$","$L7",null,{"href":"/ko/","children":"홈"}]]}]]}],["$","footer",null,{"className":"flex flex-wrap gap-x-5 gap-y-2","children":[["$","a",null,{"href":"https://github.com/joonseong11","children":"GitHub"}],["$","a",null,{"href":"https://www.linkedin.com/in/jujeon42/","children":"LinkedIn"}],["$","$L7",null,{"href":"/resume/","children":"Resume"}]]}]]}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3x7f1s-2mw18e.css","precedence":"next"}]]]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"42Peer — jujeon"}],["$","meta","1",{"name":"description","content":"I founded a peer learning community at 42 Seoul and served as its first president. Of the 1,500 students on campus, 600 joined."}]]}]}],null]}],null]}],"p":"$@19","v":null,"s":"$a"}},"u":"$@1a","b":"f7mKzXnJx2zI4qAix0SEP"}
+13:null
+a:300
+1a:true
+a:C
+d:"$undefined"
+8:"$undefined"
+19:"$undefined"
+14:"$undefined"

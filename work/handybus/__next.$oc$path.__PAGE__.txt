@@ -1,0 +1,42 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/3m1ey3ae31zl2.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+5:"/_next/static/chunks/3ac0hkah-fng1.js"
+6:"/_next/static/chunks/3_ua7eg8p4mjs.js"
+7:I[22016,["$5","$6"],""]
+c:I[70877,["$5"],"default"]
+f:I[58561,["$5","$6"],"default"]
+10:I[72900,["$5","$6"],"default"]
+1d:"ViewportBoundary"
+1e:I[97367,["$2"],"$1d"]
+1f:"MetadataBoundary"
+20:I[97367,["$2"],"$1f"]
+21:"$Sreact.suspense"
+:HL["/_next/static/chunks/3x7f1s-2mw18e.css","style"]
+9:X
+9:C
+a:X
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"lang":"en","className":"reading","children":[["$","$Lf",null,{"hangul":false,"latin":true}],["$","header",null,{"className":"flex justify-between items-center","children":[["$","nav",null,{"className":"crumbs","aria-label":"Breadcrumb","children":[["$","$L7",null,{"href":"/","prefetch":false,"children":[["$","span",null,{"aria-hidden":"true","children":"←  "}],"jujeon"]}],["$","$L7",null,{"href":"/work/","children":"Work"}]]}],["$","div",null,{"className":"controls flex items-center","children":[["$","nav",null,{"className":"language flex items-center gap-1","aria-label":"Language","children":[["$","$L7",null,{"href":"/work/handybus/","replace":true,"hrefLang":"en","aria-current":"page","children":"EN"}],["$","span",null,{"aria-hidden":"true","children":"/"}],["$","$L7",null,{"href":"/ko/work/handybus/","replace":true,"hrefLang":"ko","children":"KR"}]]}],["$","$L10",null,{}]]}]]}],["$","article",null,{"children":[["$","h1",null,{"children":"HandyBus"}],["$","p",null,{"className":"role","children":"Founding Frontend Engineer · Lead Software Engineer (current)"}],false,[["$","p","p-0",{"children":"I joined before we had a product and led frontend development from the first booking flow onward. Our concert shuttle service reached a peak of about 100,000 monthly active users."}],"\n",["$","h2","h2-0",{"children":"Taking our first bookings"}],"\n",["$","p","p-1",{"children":"I joined HandyBus in October 2024, when the startup was getting off the ground at Korea University. We had three frontend engineers and one backend engineer. I chose the frontend stack and designed the initial architecture for the booking site, admin dashboard and React Native app. Together we built a way for fans to request routes, reserve seats and pay for their trips."}],"\n",["$","h2","h2-1",{"children":"When should bookings open?"}],"\n",["$","p","p-2",{"children":"I proposed opening shuttle bookings before concert ticket presales, and the team kept refining the schedule and the product. For DAY6's concert in August 2025, we recorded about 5,000 paid bookings and about ₩300 million in sales, our best result at the time."}],"\n",["$","h2","h2-2",{"children":"Sell first, build once demand is clear"}],"\n",["$","p","p-3",{"children":"When we launched Handypot, a five-seat van between fans' homes and the concert, I kept the first change small enough to undo: a temporary stop on the existing booking page. Addresses came in through a Google Form, and routes were planned by hand. Within four months, bookings grew to more than 120 vans and 600 riders a day. Manual planning took three days, so I built automated dispatch with a map for review. The operations manager estimates that the work dropped from about 24 hours to one."}],"\n","$L11","\n","$L12","\n","$L13","\n","$L14","\n","$L15","\n","$L16","\n","$L17","\n","$L18"]]}],"$L19"]}],["$L1a"],"$L1b"]}],"p":"$@1c","v":null,"s":"$a"}}]]
+b:[["children",{"s":{"n":"path","t":"oc","k":"work/handybus","s":[]},"h":131184,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3x7f1s-2mw18e.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3ac0hkah-fng1.js","async":true}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","$Lc",null,{"html":"try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}"}]}],["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]]}]]}],"p":"$@d","v":null,"s":"$a"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","main",null,{"lang":"en","className":"reading","children":[["$","header",null,{"children":["$","$L7",null,{"href":"/","children":[["$","span",null,{"aria-hidden":"true","children":"←  "}],"jujeon"]}]}],["$","article",null,{"children":[["$","h1",null,{"children":"404"}],["$","p",null,{"children":["Page not found. ",["$","$L7",null,{"href":"/","children":"Home"}]]}],["$","p",null,{"lang":"ko","children":["페이지를 찾을 수 없습니다. ",["$","$L7",null,{"href":"/ko/","children":"홈"}]]}]]}],["$","footer",null,{"className":"flex flex-wrap gap-x-5 gap-y-2","children":[["$","a",null,{"href":"https://github.com/joonseong11","children":"GitHub"}],["$","a",null,{"href":"https://www.linkedin.com/in/jujeon42/","children":"LinkedIn"}],["$","$L7",null,{"href":"/resume/","children":"Resume"}]]}]]}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3x7f1s-2mw18e.css","precedence":"next"}]]]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"HandyBus — jujeon"}],["$","meta","1",{"name":"description","content":"I joined before we had a product and led frontend development from the first booking flow onward. Our concert shuttle service reached a peak of about 100,000 monthly active users."}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$a"}},"u":"$@23","b":"f7mKzXnJx2zI4qAix0SEP"}
+24:I[97367,["$2"],"OutletBoundary"]
+11:["$","p","p-4",{"children":["$","$L7","a-0",{"href":"/projects/handypot/","prefetch":false,"children":"How I automated dispatch for Handypot"}]}]
+12:["$","h2","h2-3",{"children":"Shipping with two engineers"}]
+13:["$","p","p-5",{"children":"Since September 2025, the engineering team has consisted of a backend engineer and me. I build the frontend and lead technical discussions. The two of us agree on priorities and divide the work, then I coordinate scope and release dates with product, design and operations."}]
+14:["$","h2","h2-4",{"children":"Getting more out of a team of six"}]
+15:["$","p","p-6",{"children":"I brought Alex, a Slack agent, to our team. Our PM now changes product screens herself, checks them in a preview and sends them to an engineer for review. Our designer fixes screens, our marketer compares ad performance, and our CEO reviews proposals with it. In October 2026, all six of us used Alex, and 96.7% of the 9,629 messages people sent it came from my five teammates."}]
+16:["$","p","p-7",{"children":["I also built ",["$","a","a-0",{"href":"https://github.com/joonseong11/figma-lossless","children":"Figma Lossless"}]," to compare the screens an agent builds with the original Figma designs."]}]
+17:["$","p","p-8",{"children":["$","$L7","a-0",{"href":"/projects/alex/","prefetch":false,"children":"How Alex turns a Slack request into a preview"}]}]
+18:["$","p","p-9",{"children":["$","a","a-0",{"href":"https://medium.com/p/e8423859672d","children":"Designing push notifications for a hybrid app (in Korean)"}]}]
+19:["$","div",null,{"className":"bottom","children":[["$","nav",null,{"className":"menu","aria-label":"Menu","children":[["$","$L7","about",{"href":"/about/","children":"About"}],["$","$L7","work",{"href":"/work/","aria-current":"page","children":"Work"}],["$","$L7","writing",{"href":"/writing/","children":"Writing"}]]}],["$","footer",null,{"className":"flex flex-wrap gap-x-5 gap-y-2","children":[["$","a",null,{"href":"https://github.com/joonseong11","children":"GitHub"}],["$","a",null,{"href":"https://www.linkedin.com/in/jujeon42/","children":"LinkedIn"}],["$","$L7",null,{"href":"/resume/","children":"Resume"}]]}]]}]
+1a:["$","script","script-0",{"src":"/_next/static/chunks/3_ua7eg8p4mjs.js","async":true}]
+1b:["$","$L24",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]
+a:300
+25:null
+23:true
+a:C
+d:"$undefined"
+8:"$undefined"
+22:"$undefined"
+1c:"$undefined"
