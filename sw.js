@@ -3,9 +3,6 @@
 // returning reader downloads them again. HTML is never kept, so new text shows right after a deploy.
 // scripts/service-worker.mjs fills in { path: content hash } after `next build`. See docs/caching.md.
 const files = {
- "/_next/static/I1OQ-PQr8ntHs0IhCSLxD/_buildManifest.js": "9476e0afd3f9da68",
- "/_next/static/I1OQ-PQr8ntHs0IhCSLxD/_clientMiddlewareManifest.js": "5483e3295dc35dfe",
- "/_next/static/I1OQ-PQr8ntHs0IhCSLxD/_ssgManifest.js": "a784954157d4ae7f",
  "/_next/static/chunks/0cz1d0mv5g_q7.js": "0973c1d64c88adc8",
  "/_next/static/chunks/0x-q2uasexif4.js": "e00a41ac2b20c803",
  "/_next/static/chunks/12zzghlqdi8c5.js": "94683818262d2804",
@@ -18,6 +15,9 @@ const files = {
  "/_next/static/chunks/3k4ov4q8dsmc1.js": "588b1a4987cdd740",
  "/_next/static/chunks/3m1ey3ae31zl2.js": "3b9e0f8a5be635a6",
  "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js": "8425ce667e256941",
+ "/_next/static/sYq0JKOa3wv-fEiePEgoV/_buildManifest.js": "9476e0afd3f9da68",
+ "/_next/static/sYq0JKOa3wv-fEiePEgoV/_clientMiddlewareManifest.js": "5483e3295dc35dfe",
+ "/_next/static/sYq0JKOa3wv-fEiePEgoV/_ssgManifest.js": "a784954157d4ae7f",
  "/fonts/hangul-bold.woff2": "543eeb06a65a3b39",
  "/fonts/hangul-extended-bold.woff2": "616f6463440cef1f",
  "/fonts/hangul-extended-regular.woff2": "877e702468ed4829",
