@@ -3,14 +3,14 @@
 // returning reader downloads them again. HTML is never kept, so new text shows right after a deploy.
 // scripts/service-worker.mjs fills in { path: content hash } after `next build`. See docs/caching.md.
 const files = {
- "/_next/static/0VoT4ROzYRXVEo2S8z_rn/_buildManifest.js": "9476e0afd3f9da68",
- "/_next/static/0VoT4ROzYRXVEo2S8z_rn/_clientMiddlewareManifest.js": "5483e3295dc35dfe",
- "/_next/static/0VoT4ROzYRXVEo2S8z_rn/_ssgManifest.js": "a784954157d4ae7f",
+ "/_next/static/XVG0-1TJ2TmSGSifu7qJU/_buildManifest.js": "9476e0afd3f9da68",
+ "/_next/static/XVG0-1TJ2TmSGSifu7qJU/_clientMiddlewareManifest.js": "5483e3295dc35dfe",
+ "/_next/static/XVG0-1TJ2TmSGSifu7qJU/_ssgManifest.js": "a784954157d4ae7f",
  "/_next/static/chunks/0cz1d0mv5g_q7.js": "0973c1d64c88adc8",
  "/_next/static/chunks/0x-q2uasexif4.js": "e00a41ac2b20c803",
  "/_next/static/chunks/12zzghlqdi8c5.js": "94683818262d2804",
  "/_next/static/chunks/1geadwijuhws3.js": "0aeeeef28552523c",
- "/_next/static/chunks/1w7otwrry6kfk.css": "c8ca776e2800d762",
+ "/_next/static/chunks/1jttr0xk67yq1.css": "5197ae1a56b59f09",
  "/_next/static/chunks/2-ue40fbvxqhl.js": "c2e05901d2b919c3",
  "/_next/static/chunks/2pv9n3gf2zxli.js": "63459093e355d40b",
  "/_next/static/chunks/3ac0hkah-fng1.js": "35839b3d840fca46",
