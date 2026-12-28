@@ -1,0 +1,33 @@
+# Junseong Jeon (전준성, jujeon)
+
+> I'm the Lead Engineer at HandyBus, which sells demand-responsive shuttle rides to K-pop concerts. At peak, I run 20 agents in parallel.
+
+수요응답형 K-POP 콘서트 셔틀을 파는 핸디버스의 Lead Engineer예요. 많을 때는 에이전트를 20개씩 병렬로 돌려요.
+
+## English
+
+- [About](https://jujeon42.github.io/about/): I joined HandyBus (Stave) as its Founding Frontend Engineer and have been building the product ever since. Today I’m the team’s Lead Engineer, responsible for its technical decisions.
+- [Resume](https://jujeon42.github.io/resume/)
+- [Writing](https://jujeon42.github.io/writing/)
+- [A codebase that holds up with 20 AI agents in parallel](https://jujeon42.github.io/projects/codebase/): AI models are probabilistic, so the same task won't come back right every time. I hold agents to types, lint, tests and CI, and I automated design QA so every pull request renders all 1,000-plus screen states. The goal is agent work I can trust without reviewing it myself.
+- [Alex-ai, the agent platform our team uses to automate its own work](https://jujeon42.github.io/projects/alex/): I connected our team's context, tools and permissions on top of the open-source Hermes Agent. Teammates who don't write code automate their own work just by talking to it in Slack. Our operations team says work that used to take 20 hours now takes one.
+- [Handypot, a small-group shuttle whose MVP got its first sale in two hours](https://jujeon42.github.io/projects/handypot/): Concertgoers in Korea team up to split a cab. We turned that into a small-group shuttle. A quick, low-cost MVP brought in the first payment within two hours, and once we saw product-market fit, it became a full feature.
+- [A team process that takes ideas straight to a hypothesis test](https://jujeon42.github.io/projects/companion/): I gave our team a hypothesis test template that sets the bar for success before anything else. Hand Alex-ai a plan in Slack and it asks about what's missing, then drafts the experiment.
+- [HandyBus](https://jujeon42.github.io/work/handybus/): HandyBus runs shuttles that take fans to concerts together. I joined before launch and built the foundations of the booking site, admin dashboard and app.
+- [Peer](https://jujeon42.github.io/work/peer/): A software agency I started while studying at École 42. With our first client, we built a teaching platform for schoolteachers.
+- [Wassup 42](https://jujeon42.github.io/work/wassup-42/): A developer conference I planned to bring École 42's alumni and students back together.
+- [42Peer](https://jujeon42.github.io/work/42peer/): A peer-learning community I started to bring students back together after COVID had scattered them.
+
+## 한국어
+
+- [About](https://jujeon42.github.io/ko/about/): Founding Frontend Engineer로 핸디버스(스테이브)에 합류해 제품을 만들고 있어요. 지금은 Lead Engineer로 팀의 기술 결정을 맡고 있어요.
+- [Resume](https://jujeon42.github.io/ko/resume/)
+- [Writing](https://jujeon42.github.io/ko/writing/)
+- [AI 에이전트 20개를 병렬로 돌려도 안정적인 코드베이스](https://jujeon42.github.io/ko/projects/codebase/): AI 모델은 확률적으로 답해서 같은 일을 시켜도 매번 맞는다는 보장이 없어요. 그래서 타입과 lint, 테스트, CI로 제약을 걸고, PR마다 1,000개가 넘는 화면 상태를 모두 렌더링해 디자인 QA까지 자동화했어요. 제가 검토하지 않아도 에이전트의 작업을 믿을 수 있는 수준까지 끌어올리는 게 목표예요.
+- [Alex-ai, 팀원이 직접 업무를 자동화하는 사내 에이전트 플랫폼](https://jujeon42.github.io/ko/projects/alex/): 오픈소스 Hermes Agent 위에 팀의 맥락과 도구, 권한을 연결했어요. 코드를 쓰지 않는 팀원도 Slack에서 말을 걸어 자기 업무를 자동화해요. 오퍼레이션에선 20시간 걸리던 운영 업무를 이제 1시간이면 끝낸다고 말해요.
+- [핸디팟, MVP로 두 시간 만에 첫 결제를 받은 소규모 셔틀](https://jujeon42.github.io/ko/projects/handypot/): 여럿이 택시를 나눠 타는 택시팟을 소규모 셔틀로 만든 상품이에요. 최소 비용으로 빠르게 MVP를 내서 두 시간 만에 첫 결제를 받았고, PMF를 확인하자 정식 기능이 됐어요. 감당하기 어려워진 배차는 자동배차 시스템을 만들어 24시간에서 1시간으로 줄였어요.
+- [아이디어를 가설 실험으로 바로 검증하는 팀 프로세스](https://jujeon42.github.io/ko/projects/companion/): 성공 기준을 먼저 적는 가설 실험 양식을 만들어 팀 프로세스로 정했어요. Slack에서 Alex-ai에게 기획서를 건네면 빠진 내용을 묻고 실험 초안까지 써 줘요.
+- [핸디버스](https://jujeon42.github.io/ko/work/handybus/): 공연을 보러 가는 팬들이 함께 타는 셔틀 서비스예요. 첫 제품을 내기 전에 합류해 예약 웹과 어드민, 앱의 기반을 만들었어요.
+- [피어](https://jujeon42.github.io/ko/work/peer/): École 42에서 공부하던 중에 창업한 소프트웨어 개발 에이전시예요. 첫 고객과 함께 교사용 수업 플랫폼을 만들었어요.
+- [Wassup 42](https://jujeon42.github.io/ko/work/wassup-42/): École 42의 졸업생과 재학생이 다시 만나는 자리를 만들려고 기획한 개발자 콘퍼런스예요.
+- [42Peer](https://jujeon42.github.io/ko/work/42peer/): 코로나로 흩어진 교육생들이 다시 함께 배우도록 만든 동료학습 커뮤니티예요.

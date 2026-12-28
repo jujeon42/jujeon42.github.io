@@ -1,5 +1,5 @@
-:HL["/_next/static/chunks/10-79l7k19ct6.css","style"]
+:HL["/_next/static/chunks/1yk11awtf051e.css","style"]
 :HL["/portrait-studio-400.webp","image",{"imageSrcSet":"/portrait-studio-400.webp 400w, /portrait-studio-600.webp 600w","imageSizes":"200px"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
-1:[["children",{"s":{"n":"path","t":"oc","k":"ko/about","s":["photo-previews"]},"h":131184,"c":"$Q2"}]]
-0:{"b":"gcP_ZJmuMh_6Tq9tI1sYs","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+1:[["children",{"s":{"n":"path","t":"oc","k":"ko/about","s":["llms.txt","photo-previews"]},"h":131184,"c":"$Q2"}]]
+0:{"b":"cClBPNHcftBNs89E0iQys","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
