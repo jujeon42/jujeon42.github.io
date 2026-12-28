@@ -3,9 +3,9 @@
 // returning reader downloads them again. HTML is never kept, so new text shows right after a deploy.
 // scripts/service-worker.mjs fills in { path: content hash } after `next build`. See docs/caching.md.
 const files = {
- "/_next/static/cClBPNHcftBNs89E0iQys/_buildManifest.js": "9476e0afd3f9da68",
- "/_next/static/cClBPNHcftBNs89E0iQys/_clientMiddlewareManifest.js": "5483e3295dc35dfe",
- "/_next/static/cClBPNHcftBNs89E0iQys/_ssgManifest.js": "a784954157d4ae7f",
+ "/_next/static/QCuSMQLAhqEeBo-5muYvn/_buildManifest.js": "9476e0afd3f9da68",
+ "/_next/static/QCuSMQLAhqEeBo-5muYvn/_clientMiddlewareManifest.js": "5483e3295dc35dfe",
+ "/_next/static/QCuSMQLAhqEeBo-5muYvn/_ssgManifest.js": "a784954157d4ae7f",
  "/_next/static/chunks/00ki3wgkfvhk1.js": "8d87150c2aa88440",
  "/_next/static/chunks/0cz1d0mv5g_q7.js": "0973c1d64c88adc8",
  "/_next/static/chunks/0dpuclyh2f327.js": "d370370448ce2020",
