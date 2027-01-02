@@ -1,4 +1,5 @@
-:HL["/_next/static/chunks/1yk11awtf051e.css","style"]
+:HL["/_next/static/chunks/21k1n81z92t31.css","style"]
+:HL["/_next/static/chunks/1sn8hl1g2-09s.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"path","t":"oc","k":"ko/resume","s":["llms.txt","photo-previews"]},"h":131184,"c":"$Q2"}]]
-0:{"b":"QCuSMQLAhqEeBo-5muYvn","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"hq4EsgHPJb0nSuVNKwiu0","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
